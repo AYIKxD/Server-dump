@@ -1,0 +1,78 @@
+Device time, uptime, kernel, crDroid, incremental, slot, boot completion, SELinux, driver.ready, conninfra_loader, mnld
+Wed Dec 30 01:18:12 IST 2026
+ 01:18:12 up  3:34,  0 users,  load average: 11.44, 10.98, 9.99
+4.19.325-cip137-st21-831352-gb7acf3c92ef0
+v13.2-20261229
+1798514864
+_b
+1
+Enforcing
+yes
+stopped
+running
+
+Device nodes and platform bindings
+ls: /dev/gps_pwr: No such file or directory
+crw-rw---- 1 system    system    u:object_r:connfem_device:s0    509,   0 2026-12-29 21:44 /dev/connfem
+crw-rw---- 1 system    system    u:object_r:conninfra_device:s0  164,   0 2026-12-29 21:44 /dev/conninfra_dev
+crw-rw---- 1 gps       gps       u:object_r:gps_emi_device:s0    467,   0 2026-12-29 21:44 /dev/gps_emi
+crw-rw---- 1 gps       gps       u:object_r:mnld_device:s0       468,   0 2026-12-29 21:44 /dev/gpsdl0
+crw-rw---- 1 gps       gps       u:object_r:mnld_device:s0       468,   1 2026-12-29 21:44 /dev/gpsdl1
+crw-rw---- 1 bluetooth bluetooth u:object_r:stpbt_device:s0      192,   0 2026-12-29 21:44 /dev/stpbt
+crw-rw---- 1 wifi      wifi      u:object_r:wmtWifi_device:s0    465,   0 2026-12-29 21:44 /dev/wmtWifi
+lrwxrwxrwx 1 root root 0 2026-12-30 01:18 /sys/bus/platform/devices/18000000.consys/driver -> ../../../bus/platform/drivers/mtk_conninfra
+lrwxrwxrwx 1 root root 0 2026-12-30 01:18 /sys/bus/platform/devices/18000000.gps/driver -> ../../../bus/platform/drivers/gps
+lrwxrwxrwx 1 root root 0 2026-12-29 21:44 /sys/bus/platform/devices/18000000.wifi/driver -> ../../../bus/platform/drivers/wlan
+
+Running kernel config
+CONFIG_MTK_CONNFEM=y
+CONFIG_WLAN_DRV_BUILD_IN=y
+CONFIG_MTK_AUDIODSP_LEGACY=y
+# CONFIG_MTK_ADSP_LOGGER_IPI32_TEST is not set
+
+Power hint paths
+      "Path": "/sys/devices/platform/13000000.mali/js_ctx_scheduling_mode",
+      "Path": "/sys/devices/platform/13000000.mali/js_scheduling_period",
+      "Path": "/sys/devices/platform/13000000.mali/dvfs_period",
+
+cmd wifi status with identifiers removed
+Supplicant state: COMPLETED
+Wi-Fi standard: 11ac
+RSSI: -49
+Frequency: 5745MHz
+curState=ConnectModeState
+curState=L3ConnectedState
+mWifiLogProto.numHalCrashes=0
+mWifiLogProto.numWificondCrashes=0
+mWifiLogProto.numSupplicantCrashes=0
+mWifiLogProto.numHostapdCrashes=0
+mWifiLogProto.numSetupClientInterfaceFailureDueToHal=0
+mWifiLogProto.numSetupClientInterfaceFailureDueToWificond=0
+mWifiLogProto.numSetupClientInterfaceFailureDueToSupplicant=0
+mWifiLogProto.numSetupSoftApInterfaceFailureDueToHal=0
+mWifiLogProto.numSetupSoftApInterfaceFailureDueToWificond=0
+mWifiLogProto.numSetupSoftApInterfaceFailureDueToHostapd=0
+mWifiLogProto.numIpRenewalFailure=0
+mWifiLogProto.SoftApManagerReturnCodeCounts:
+  SUCCESS: 2
+  FAILED_GENERAL_ERROR: 0
+  FAILED_NO_CHANNEL: 0
+  FAILED_UNSUPPORTED_CONFIGURATION: 0
+12-30 01:16:47.273  8506  8506 I hostapd : ap0: AP-ENABLED
+12-30 01:17:03.358  8506  8506 I hostapd : ap0: AP-DISABLED
+12-30 01:17:05.288  8555  8555 I hostapd : ap0: AP-ENABLED
+12-30 01:16:39.128   973  3033 E WifiHAL : failed to stop RSSI monitoring = -1
+12-30 01:16:43.911   973   983 E WifiHAL : failed to get usable channel; result = -3
+12-30 01:17:03.651   973  3033 E WifiHAL : failed to get usable channel; result = -3
+12-30 01:18:12.002   973  3033 E WifiHAL : Failed to register wake stats  response; result = -3
+12-30 01:18:12.219   973  3033 E WifiHAL : Failed to register get pkt fate response; result = -3
+
+Bluetooth state and GNSS provider
+  State:         OFF
+  12-29 22:02:41.590 Enable     APPLICATION_REQUEST  com.android.systemui
+  12-29 22:02:44.600 Disable    APPLICATION_REQUEST  com.android.systemui
+Bluetooth crashed 0 times
+      mStarted=false   (changed +3h34m7s209ms ago)
+        Number of location reports: 0
+        Total number of sv status messages processed: 0
+    GNSS Hardware Model Name: MTK_MNLD_default,MNL_VER_default

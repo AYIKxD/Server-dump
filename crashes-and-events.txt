@@ -1,0 +1,20 @@
+Current boot records
+2026-12-29 21:45:02 SYSTEM_BOOT (text, 614 bytes)
+2026-12-29 22:05:47 SYSTEM_TOMBSTONE (compressed text, 5553 bytes)
+2026-12-29 22:05:47 SYSTEM_TOMBSTONE (compressed text, 5690 bytes)
+2026-12-29 22:05:48 SYSTEM_TOMBSTONE (compressed text, 5260 bytes)
+
+Current crash buffer, app install paths shortened
+12-29 22:05:47.454  5764  5764 F libc    : Fatal signal 31 (SIGSYS), code 1 (SYS_SECCOMP), syscall 142 in tid 5764 (libksud.so), pid 5764 (libksud.so)
+12-29 22:05:47.485  5769  5769 F DEBUG   : Cmdline: [KernelSU app]/lib/arm64/libksud.so debug su
+12-29 22:05:47.551  5778  5778 F libc    : Fatal signal 31 (SIGSYS), code 1 (SYS_SECCOMP), syscall 142 in tid 5778 (libksud.so), pid 5778 (libksud.so)
+12-29 22:05:47.593  5782  5782 F DEBUG   : Cmdline: [KernelSU app]/lib/arm64/libksud.so debug su -g
+12-29 22:05:48.190  5790  5790 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5790 (main), pid 5790 (main)
+12-29 22:05:48.503  5816  5816 F DEBUG   : Cmdline: me.weishu.kernelsu:root:0
+12-29 22:05:48.503  5816  5816 F DEBUG   : Abort message: 'Check failed: system_class_loader != nullptr java.lang.ExceptionInInitializerError:
+12-29 22:05:48.503  5816  5816 F DEBUG   : Caused by: java.lang.SecurityException: Writable dex file '/data/user_de/0/me.weishu.kernelsu/cache/main.jar' is not allowed.
+
+Framework warning events
+12-29 22:07:25.700  1742  5845 I am_wtf  : [0,2369,com.android.systemui,818462221,ActivityTransitionAnimator,The remote animation was neither cancelled or started within 5000]
+12-30 01:17:03.493  1742  1795 I am_wtf  : [0,2524,com.android.networkstack.process,680115789,ap0,Message 110 was not handled. Current state: InitialState]
+12-30 01:17:58.038  1742  4886 I am_wtf  : [0,8650,org.lineageos.jelly,818527813,ViewRootImpl,Only the original thread that created a view hierarchy can touch its views. Expected: main Calling: JavaBridge]
